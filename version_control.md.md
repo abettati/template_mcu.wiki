@@ -4,7 +4,7 @@ Here's a simple workflow:
 1. Create a repo on GitHub
 2. Clone it to local
 3. Add repo to MCUXpresso
-  1. Switch to Git perspective
+    1. Switch to Git perspective
   2. Add existing local repo
   3. Browse to the local repo, check .git 
 4. Add project to repo
