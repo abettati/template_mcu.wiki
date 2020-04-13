@@ -20,3 +20,9 @@ Here's a simple workflow:
     3. Add
     4. Commit
     5. Push
+
+Working with branches:
+1. Close MCUXpresso
+2. Create and checkout a branch (terminal)
+3. Open MCUXpresso and modify
+4. Add, Commit, Push (first push will need the --set-upstream origin, e.g. `git push --set-upstream origin mc_timer`)
