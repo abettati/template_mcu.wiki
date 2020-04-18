@@ -21,5 +21,6 @@ Create m4 project:
 * Check "Create 'inc' directory and add to path"
 * Adjust Memory Configuration
   * Add Flash: Name SPIFI, Location 0x14000000, Size 0x400000 and I move it to the last position, driver `LPC18_43_SPIFI_GENERIC.cfx` from `/usr/local/mcuxpressoide-11.1.1_3241/ide/plugins/com.nxp.mcuxpresso.tools.bin.linux_11.1.0.202002241259/binaries/Flash`
+* Select companion m0sub project 8the one created before)
 * Finish
 * Check that it builds correctly
