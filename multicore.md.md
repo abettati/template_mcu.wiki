@@ -1,3 +1,4 @@
+### Create MC Projects
 Procedure needed to create LPC4370 compatible m4-m0sub multicore projects in MCUXpresso 11.1.1.
 Import LPCOpen libaries:
 * File > Import > Existing projects into workspace > From file archive 
@@ -51,3 +52,9 @@ As with m0 project, update paths to work with latest LPCOpen:
     * MCU Assembler > General:
         * Add `"${workspace_loc:/lpc_chip_43xx/inc/config_43xx}"`
         * `"${workspace_loc:/lpc_chip_43xx/inc/usbd_rom}"`
+
+### Debug MC Projects
+* Select `Attach to a running target using LinkServer` for the m0sub project (LS icon in Quickstart Panel > Debug your project)
+* Debug m4 prj: Select `JTAG` (it will stop)
+* Debug m0 prj: Select `->TDO`
+* Resum al debug sessions (twice, since after the firs time is the m0 that stops)
