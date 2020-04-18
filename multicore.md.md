@@ -42,3 +42,12 @@ Create m4 project:
 * Select companion m0sub project 8the one created before)
 * Finish
 * Check that it builds correctly
+
+As with m0 project, update paths to work with latest LPCOpen:
+* Properties > C/C++ Build > Settings
+    * MCU C Compiler > Inlcudes:
+        * Add `"${workspace_loc:/lpc_chip_43xx/inc/config_43xx}"`
+        * `"${workspace_loc:/lpc_chip_43xx/inc/usbd_rom}"`
+    * MCU Assembler > General:
+        * Add `"${workspace_loc:/lpc_chip_43xx/inc/config_43xx}"`
+        * `"${workspace_loc:/lpc_chip_43xx/inc/usbd_rom}"`
