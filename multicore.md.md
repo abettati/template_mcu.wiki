@@ -20,6 +20,15 @@ Create m0sub project:
 * Finish
 * Check that it builds correctly
 
+Update paths to work with latest LPCOpen:
+* Properties > C/C++ Build > Settings
+    * MCU C Compiler > Inlcudes:
+        * `"${workspace_loc:/lpc_chip_43xx_m0/inc/config_43xx_m0sub}"`
+        * `"${workspace_loc:/lpc_chip_43xx_m0/inc/usbd_rom}"`
+    * MCU Assembler > General:
+        * `"${workspace_loc:/lpc_chip_43xx_m0/inc/config_43xx_m0sub}"`
+        * `"${workspace_loc:/lpc_chip_43xx_m0/inc/usbd_rom}"`
+
 Create m4 project:
 * File > New > Project > MCUXpresso IDE > New C/C++ Project
 * Select Preinstalled MCU: LPC4370
