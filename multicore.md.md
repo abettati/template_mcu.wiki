@@ -1,4 +1,13 @@
 Procedure needed to create LPC4370 compatible m4-m0sub multicore projects in MCUXpresso 11.1.1.
+Import LPCOpen libaries:
+* File > Import > Existing projects into workspace > From file archive 
+* Select latest LPCOpen archive (e.g. `lpcopen_3_02_lpcxpresso_link2_4370.zip`)
+* Select useful projects:
+ * `lpc_chip_43xx`
+ * `lpc_chip_43xx_m0`
+ * `lpc_board_nxp_lpclink2_4370`
+ * `lpc_board_nxp_lpclink2_4370_m0`
+
 Create m0sub project:
 * File > New > Project > MCUXpresso IDE > New C/C++ Project
 * Select Preinstalled MCU: LPC4370-M0
