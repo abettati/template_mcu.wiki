@@ -6,3 +6,20 @@ Create m0sub project:
 * Set project name
 * Select LPCOpen Chip Library Project `lpc_chip_43xx_m0`
 * Select LPCOpen Board Library Project `lpc_board_nxp_lpclink2_4370_m0`
+* Check "Create 'inc' directory and add to path"
+* Adjust Memory Configuration (e.g. I delete everything except `RamM0Sub16` and `RamM0Sub2`) 
+* Finish
+* Check that it builds correctly
+
+Create m4 project:
+* File > New > Project > MCUXpresso IDE > New C/C++ Project
+* Select Preinstalled MCU: LPC4370
+* Choose wizard: LPC43XX Multicore M4, LPCOpen - C Project
+* Set project name
+* Select LPCOpen Chip Library Project `lpc_chip_43xx`
+* Select LPCOpen Board Library Project `lpc_board_nxp_lpclink2_4370`
+* Check "Create 'inc' directory and add to path"
+* Adjust Memory Configuration
+  * Add Flash: Name SPIFI, Location 0x14000000, Size 0x400000 and I move it to the last position, driver `LPC18_43_SPIFI_GENERIC.cfx` form `/usr/local/mcuxpressoide-11.1.1_3241/ide/plugins/com.nxp.mcuxpresso.tools.bin.linux_11.1.0.202002241259/binaries/Flash`
+* Finish
+* Check that it builds correctly
