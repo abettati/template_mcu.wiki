@@ -21,6 +21,13 @@ Here's a simple workflow:
     4. Commit
     5. Push
 
+Example of `.gitignore` file content:
+```
+/Debug/
+.settings
+*.launch
+```
+
 Working with branches:
 1. Close MCUXpresso
 2. Create and checkout a branch (terminal)
