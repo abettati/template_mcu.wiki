@@ -57,4 +57,33 @@ As with m0 project, update paths to work with latest LPCOpen:
 * Select `Attach to a running target using LinkServer` for the m0sub project (LS icon in Quickstart Panel > Debug your project)
 * Debug m4 prj: Select `JTAG` (it will stop)
 * Debug m0 prj: Select `->TDO`
-* Resum al debug sessions (twice, since after the firs time is the m0 that stops)
+* Resume all debug sessions (twice, since after the firs time is the m0 that stops)
+
+## MC Projects using M0APP
+Project creation is the same as with M0SUB, with the corresponding path correctly updated.
+Update paths to work with latest LPCOpen:
+* Properties > C/C++ Build > Settings
+    * MCU C Compiler > Inlcudes:
+        * `"${workspace_loc:/lpc_chip_43xx_m0/inc/config_43xx_m0app}"`
+        * `"${workspace_loc:/lpc_chip_43xx_m0/inc/usbd_rom}"`
+    * MCU Assembler > General:
+        * `"${workspace_loc:/lpc_chip_43xx_m0/inc/config_43xx_m0app}"`
+        * `"${workspace_loc:/lpc_chip_43xx_m0/inc/usbd_rom}"`
+
+Some more problems arise due to the fact that M0APP is not an isolated subsystem like m0sub: configurations of m0app and m4 project must agree on where m0app code should be placed.
+
+### Run from SPIFI
+By default m4 tries to run m0app from RAM2. In case we want to run both m4 and m0app from SPIFI it is necessary to split the SPIFI region in two: BankA will be for m4 code and BankB for m0app code.
+
+Configure BANKB in m0app:
+* Properties > C/C++ Build > MCU Settings
+    * Add FLASH: `Name: BankB Location 0x1B000000 Size 0x80000` (~512KB)
+
+Configure BANKA and BANKB in m4:
+* Properties > C/C++ Build > MCU Settings
+    * Add FLASH: `Name: BankA Location 0x14000000 Size 0x80000` (~512KB)
+    * Add FLASH: `Name: BankB Location 0x1B000000 Size 0x80000` (~512KB)
+* Properties > C/C++ Build > Settings > Multicore
+    * For Master Memory Region select `BankB`
+
+Note that by default, for each project, code is placed and executed from the first FLASH location in memory map.
