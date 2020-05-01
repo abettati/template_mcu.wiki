@@ -26,6 +26,8 @@ Example of `.gitignore` file content:
 /Debug/
 .settings
 *.launch
+.cproject
+.project
 ```
 
 Working with branches:
