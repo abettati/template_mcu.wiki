@@ -81,7 +81,7 @@ Configure BANKB in m0app:
 
 Configure BANKA and BANKB in m4:
 * Properties > C/C++ Build > MCU Settings
-    * Add FLASH: `Name: BankA Location 0x14000000 Size 0x80000` (~512KB)
+    * Add FLASH: `Name: BankA Location 0x1A000000 Size 0x80000` (~512KB)
     * Add FLASH: `Name: BankB Location 0x1B000000 Size 0x80000` (~512KB)
 * Properties > C/C++ Build > Settings > Multicore
     * For Master Memory Region select `BankB`
