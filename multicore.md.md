@@ -87,3 +87,12 @@ Configure BANKA and BANKB in m4:
     * For Master Memory Region select `BankB`
 
 Note that by default, for each project, code is placed and executed from the first FLASH location in memory map.
+
+### Debug M0APP MC Projects
+* m4 prj: hit `Debug` 
+* m4 prj: Select `JTAG` (it will stop)
+* m0 prj: Select `Attach to a running target using LinkServer` (LS icon in Quickstart Panel > Debug your project)
+* m0 prj: Select `->TDO`
+Two debug sessions will appear in the `Debug` tab, one for the master and one for the slave.
+* Hit Resume (F8): it will stop at main in m0
+* Hit Resume (F8)
