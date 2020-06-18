@@ -1,3 +1,7 @@
+## Multicore (MC) Projects
+Useful links:
+* [LPC43XX Multicore Applications](https://community.nxp.com/thread/390661)
+
 ### Create MC Projects
 Procedure needed to create LPC4370 compatible m4-m0sub multicore projects in MCUXpresso 11.1.1.
 Import LPCOpen libaries:
