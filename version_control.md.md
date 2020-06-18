@@ -1,4 +1,6 @@
 # Git Workflow in MCUXpresso
+Useful links:
+* [mcuoneclipse](https://mcuoneclipse.com/2018/09/30/tutorial-git-with-eclipse/)
 MCUXpresso embeds the eGit plug-in for Eclipse.
 Here's a simple workflow:
 1. Create a repo on GitHub
